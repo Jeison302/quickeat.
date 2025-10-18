@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickEat - Pedidos de Comida Rápida</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍔 QuickEat</h1>
+    <nav>
+      <button class="nav-btn" id="menuBtn">Menú</button>
+      <button class="nav-btn" id="pedidoBtn">Mi Pedido</button>
+      <button class="nav-btn" id="perfilBtn">Perfil</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sección del Menú -->
+    <section id="menu" class="active">
+      <h2>Menú</h2>
+
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2014/10/23/18/05/burger-500054_1280.jpg" alt="Hamburguesa Clásica">
+        <h3>Hamburguesa Clásica</h3>
+        <p>Pan suave, carne 100% res, lechuga, tomate y queso cheddar.</p>
+        <p class="price">$5.00</p>
+        <button class="add-btn" data-producto="Hamburguesa Clásica" data-precio="5">Agregar</button>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/french-fries-1238440_1280.jpg" alt="Papas Fritas">
+        <h3>Papas Fritas</h3>
+        <p>Crujientes y doradas, perfectas para acompañar tu combo.</p>
+        <p class="price">$3.00</p>
+        <button class="add-btn" data-producto="Papas Fritas" data-precio="3">Agregar</button>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/soda-1238450_1280.jpg" alt="Refresco">
+        <h3>Refresco</h3>
+        <p>Bebida fría para disfrutar con tu comida.</p>
+        <p class="price">$2.00</p>
+        <button class="add-btn" data-producto="Refresco" data-precio="2">Agregar</button>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2017/05/07/08/56/pizza-2299970_1280.jpg" alt="Pizza Individual">
+        <h3>Pizza Individual</h3>
+        <p>Base artesanal, salsa de tomate natural y queso mozzarella.</p>
+        <p class="price">$6.00</p>
+        <button class="add-btn" data-producto="Pizza Individual" data-precio="6">Agregar</button>
+      </div>
+    </section>
+
+    <!-- Sección del Pedido -->
+    <section id="pedido">
+      <h2>Tu Pedido</h2>
+      <ul id="listaPedido"></ul>
+      <h3 id="total">Total: $0.00</h3>
+      <button class="finalizar-btn" id="finalizarBtn">Finalizar Pedido</button>
+    </section>
+
+    <!-- Sección de Perfil -->
+    <section id="perfil">
+      <h2>Perfil del Usuario</h2>
+      <p><strong>Nombre:</strong> Jeison</p>
+      <p><strong>Miembro desde:</strong> 2024</p>
+      <p><strong>Pedidos Completados:</strong> 15</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 QuickEat - Tu comida en un clic 🍟</p>
+  </footer>
+</body>
+</html>
+
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
